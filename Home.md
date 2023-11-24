@@ -5,7 +5,7 @@ FOR THE PUTIN LEGEND IMPERATOR OF HUMANITY
 - [стартовый экран]
 - [экран логина]
 - [основной экран]
-
+![](http://img2.safereactor.cc/pics/post/full/Roboute-Guilliman-Primarchs-Warhammer-40000-%D1%84%D1%8D%D0%BD%D0%B4%D0%BE%D0%BC%D1%8B-3980211.jpeg)
 'print ("hello")'
 'print ("hello")'
 'print ("hello")'
